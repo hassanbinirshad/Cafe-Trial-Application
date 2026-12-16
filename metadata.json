@@ -1,0 +1,6 @@
+{
+  "name": "Maju Cafe",
+  "description": "Artisanal neighborhood roastery ordering, live delivery tracking, loyalty rewards, and cafe operations suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

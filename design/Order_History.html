@@ -1,0 +1,422 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "tertiary-fixed-dim": "#88d982", "on-secondary-fixed-variant": "#802a00", "secondary-fixed-dim": "#ffb59a", "surface-variant": "#ffdbce", "tertiary-container": "#003508", "tertiary-fixed": "#a3f69c", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#005312", "surface-container-high": "#ffe2d9", "on-secondary-container": "#531800", "inverse-on-surface": "#ffede7", "secondary-container": "#fc6018", "on-primary-fixed": "#2b1613", "on-error-container": "#93000a", "on-error": "#ffffff", "on-tertiary-fixed": "#002204", "surface-container-highest": "#ffdbce", "on-primary": "#ffffff", "inverse-primary": "#e3beb8", "on-surface": "#2b160f", "surface-bright": "#fff8f6", "surface-container-low": "#fff1ec", "surface-container": "#ffe9e2", "on-primary-fixed-variant": "#5b403c", "surface-tint": "#745853", "on-secondary-fixed": "#380d00", "secondary-fixed": "#ffdbcf", "surface-container-lowest": "#ffffff", "outline": "#827472", "surface-dim": "#f8d2c4", "primary-container": "#3e2723", "on-primary-container": "#ae8d87", "on-tertiary-container": "#56a554", "primary-fixed": "#ffdad4", "error": "#ba1a1a", "inverse-surface": "#422b22", "on-secondary": "#ffffff", "tertiary": "#001d03", "primary": "#271310", "surface": "#fff8f6", "secondary": "#a83900", "background": "#fff8f6", "outline-variant": "#d3c3c0", "on-background": "#2b160f", "on-surface-variant": "#504442", "primary-fixed-dim": "#e3beb8" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-desktop": "3rem", "space-xl": "2rem", "space-2xl": "3rem", "gutter-desktop": "1.5rem", "space-lg": "1.5rem", "space-xs": "0.5rem", "space-3xl": "4rem", "container-max": "75rem", "space-sm": "0.75rem", "gutter-mobile": "1rem", "space-md": "1rem", "margin-mobile": "1rem", "margin-tablet": "2rem", "space-2xs": "0.25rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-sm": ["Inter"], "title-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "display-lg-mobile": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}], "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}], "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}], "title-sm": ["16px", {"lineHeight": "22px", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "700"}], "headline-lg-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700"}], "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}], "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(62,39,35,0.04)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-xs"><img alt="Maju Cafe Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf5oPzuLdVbXf2W5Il2jwmHi9JUtE_mztwc0vdq0DzFWFc-rmgrkMmo-wzQNwvcw0B96t1RR0Q89PsrWye4QnSlq61ttp3YZ60fxh0OGNEAIKUlachjrjjr8DEofSCxdN0oS9F4d9pY81UeltGfzQE2eJOYfjt0qvFa1_g3raaqP-KSXwja3vewQyL5mAWZuCxFlG3FjSAgRQP5h6Lc56vQQ5zmDmAQJgPYhROcZvBTsmQKTAeIJgk"><span class="font-title-md text-title-md text-primary tracking-tight">Maju Cafe</span></div><div class="flex items-center gap-space-sm"><span class="font-label-md text-label-md text-on-surface-variant hidden sm:inline">Order History</span><button aria-label="Cart" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors relative"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary"></span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(62,39,35,0.08)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6kMr2kENyWZiFDaZZfEQn9ezSPnwWOSpfUZNM2t5lWXpk850ZXay3ETpXef5Ojx18uSRfXcG9ju471tLFV23CrIdPx4S7JF9l9DqVodngSAf_IiK6FBhIotiCt5OGUbrJOKPrxEeDHffeT4gxqoh5hQdnhAees6Q-rfTUhJNSsjwb9z0UigtqkAcocCKSZ5eTO6HTp4YCHLV8rlax2IQsO2FnbH6vkmN4z-WqP9ivZA7YFtmACA3R"></div></div></div></header><main class="flex-1 flex flex-col relative w-full bg-surface pt-16 pb-24"><div class="flex flex-col w-full px-gutter-mobile space-y-space-md">
+<!-- Top Greeting & Loyalty Delight Banner -->
+<section class="rounded-xl p-space-md bg-gradient-to-r from-primary-container via-[#4e342e] to-primary text-on-primary shadow-md relative overflow-hidden">
+<div class="absolute -right-4 -bottom-6 w-28 h-28 rounded-full bg-secondary/15 pointer-events-none blur-xl"></div>
+<div class="flex items-center justify-between relative z-10">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-container text-[26px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<div>
+<div class="flex items-center gap-space-2xs">
+<span class="font-headline-sm text-headline-sm font-bold text-on-primary">340</span>
+<span class="font-label-sm text-label-sm tracking-wide text-secondary-fixed uppercase">Maju Beans</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container-low flex items-center gap-1 mt-0.5">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+            1 free handcrafted coffee ready to claim!
+          </p>
+</div>
+</div>
+<button class="px-space-sm py-space-2xs rounded-full bg-secondary-container hover:bg-secondary text-on-secondary font-label-md text-label-md shadow-sm active:scale-95 transition-transform flex items-center gap-1">
+<span>Redeem</span>
+<span class="material-symbols-outlined text-[16px]">redeem</span>
+</button>
+</div>
+<!-- Micro bean progress track toward next perk -->
+<div class="mt-space-sm pt-space-xs border-t-0 bg-primary/30 rounded-lg p-space-2xs flex items-center justify-between text-on-surface-variant text-[11px]">
+<div class="flex items-center gap-1.5 text-surface-container-high font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-dim">check_circle</span>
+<span>Tier: Gold Roaster</span>
+</div>
+<span class="font-label-sm text-label-sm text-surface-container-low">60 beans to Free Artisanal Pastry</span>
+</div>
+</section>
+<!-- Title & Interactive Filter Segment -->
+<section class="space-y-space-sm">
+<div class="flex items-baseline justify-between">
+<div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Past Orders &amp; Re-order</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Revisit your freshly brewed favorites in one tap</p>
+</div>
+<span class="font-label-md text-label-md text-secondary font-semibold bg-surface-container-high px-space-xs py-0.5 rounded-full">3 Orders</span>
+</div>
+<!-- Segmented Tab Filter -->
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-full shadow-inner" id="filter-tabs">
+<button class="tab-btn flex-1 py-1.5 px-space-sm rounded-full font-label-md text-label-md text-center transition-all duration-200 bg-primary text-on-primary shadow-sm" onclick="filterOrders('all', this)">
+        All Orders
+      </button>
+<button class="tab-btn flex-1 py-1.5 px-space-sm rounded-full font-label-md text-label-md text-center transition-all duration-200 text-on-surface-variant hover:text-on-surface" onclick="filterOrders('delivered', this)">
+        Delivered
+      </button>
+<button class="tab-btn flex-1 py-1.5 px-space-sm rounded-full font-label-md text-label-md text-center transition-all duration-200 text-on-surface-variant hover:text-on-surface" onclick="filterOrders('takeaway', this)">
+        Takeaway Pickup
+      </button>
+</div>
+</section>
+<!-- Orders Stream -->
+<div class="space-y-space-md" id="orders-list">
+<!-- Card 1: Today 10:18 AM -->
+<article class="order-card rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_4px_16px_rgba(62,39,35,0.06)] space-y-space-sm" data-category="delivered">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h2 class="font-title-sm text-title-sm text-primary tracking-tight">Order #MAJU-89421</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Today • 10:18 AM</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant px-2.5 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant"></span>
+          Delivered
+        </span>
+</div>
+<!-- Item Preview List with visual thumbnail row -->
+<div class="bg-surface-container-low rounded-xl p-space-sm space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<img class="w-14 h-14 rounded-lg object-cover shadow-sm shrink-0" data-alt="A warm top-down ceramic cup filled with silky caramel macchiato topped with dark roasted espresso drizzle and creamy microfoam, artisanal Maju Cafe lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxy26umg7mvLnNW1KQJAc5rctrVNsEsTtaTFtzTJWlJwf5trL5WkDPlgcbi2lmrjUWaFprtlnqtzjZmQP6VUwM9F-dKq8wFjwnnNnhm8RjAeiPJiPFxWXPvW-RUNcj10fSOyOVHIPvxt2ccLSe0M-qMq_JrIsg1lyj-ghJ7Gyq_ZAm856MFrkQRBP8rRcBadgRPNS32whTiq11Hu3QOhAUki3EUSoGl2IXmewHFmpagc-kmyi98DCT">
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="font-label-lg text-label-lg text-primary truncate">Velvet Caramel Macchiato</p>
+<span class="font-label-md text-label-md text-on-surface font-semibold shrink-0 ml-2">1x</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Oat Milk • Extra Warm • Half Sweet</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-2xs">
+<img class="w-14 h-14 rounded-lg object-cover shadow-sm shrink-0" data-alt="A rustic sourdough slice loaded with warm sautéed wild truffle mushrooms, fresh thyme, and shaved parmesan, warm daylight cafe photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALSII7_cxrH0DPX8GfK291SynxsgOaoWnbEXpMYSbEazbw0NAoFIRZ2QhpBpljXg8S7pibpSeGjIEI1GER5P1HdWIQNplgtUF5cpI-z9MYTHDidabXTrebbHnRDVaRyg3gggJ3xyWxI4K4fscutTnZAJsDM1W-nY9R59w0HW4NFVHR1E6C_YSQ9IWgDC8CtEl2SLMLjQqpEA6517Ko_76U-1p7XbPweWznZffn1CRfg4dM9EbUtPXE">
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="font-label-lg text-label-lg text-primary truncate">Truffle Mushroom Toast</p>
+<span class="font-label-md text-label-md text-on-surface font-semibold shrink-0 ml-2">1x</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Poached Egg • Chili Crunch</p>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-2xs font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">bakery_dining</span>
+            Cinnamon Pecan Swirl (2)
+          </span>
+<span class="font-label-md text-label-md text-on-surface">Included</span>
+</div>
+</div>
+<!-- Total & Action Triggers -->
+<div class="pt-space-2xs flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Total Paid</span>
+<p class="font-headline-sm text-headline-sm font-bold text-primary">$24.57</p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-3 py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-1 transition-colors" onclick="openReviewModal('MAJU-89421')">
+<span class="material-symbols-outlined text-[16px] text-secondary">star</span>
+<span>Rate</span>
+</button>
+<button class="px-space-md py-2 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1" onclick="triggerReorder('MAJU-89421', 3)">
+<span class="material-symbols-outlined text-[16px]">autorenew</span>
+<span>Re-order All Items</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2: Yesterday 8:40 AM -->
+<article class="order-card rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_4px_16px_rgba(62,39,35,0.06)] space-y-space-sm" data-category="delivered">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">moped</span>
+</div>
+<div>
+<h2 class="font-title-sm text-title-sm text-primary tracking-tight">Order #MAJU-86102</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Yesterday • 8:40 AM</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant px-2.5 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant"></span>
+          Delivered
+        </span>
+</div>
+<!-- Item Detail Box -->
+<div class="bg-surface-container-low rounded-xl p-space-sm space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<img class="w-14 h-14 rounded-lg object-cover shadow-sm shrink-0" data-alt="A tall condensation-covered ribbed glass of iced vanilla latte with rich swirl layers of espresso and oat milk, golden morning light on marble cafe table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVC7GzhSvZ0DvquqIuo2Bm9cIT1Gyg4lk8YwlL0tLAiTxojvEXXQHZFQmmlTjTPKSvZ-ayEP_XHXmg5fn2rLjsJiPXKdPVWUv6foQhZ4lyWINun6pa026MqpAM-SFvVZvKAjz4Lrr_wC0asXnOkj-9TKxVwQbL66v0De2V1E_DG-C0wLGDFF7KVuZYUQaksxBsn0pHbdontWUrlGzJB23g97wJ-ew-mBI1joFsrAEUBgeZjt1UjM-U">
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="font-label-lg text-label-lg text-primary truncate">Iced Oat Vanilla Latte</p>
+<span class="font-label-md text-label-md text-on-surface font-semibold shrink-0 ml-2">1x</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Large • Madagascar Vanilla • Less Ice</p>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-2xs font-body-sm text-body-sm">
+<span class="flex items-center gap-1 truncate">
+<span class="material-symbols-outlined text-[16px]">brunch_dining</span>
+            Avocado Smash Brioche (1)
+          </span>
+<span class="font-label-md text-label-md text-on-surface font-medium shrink-0">Flaky Brioche</span>
+</div>
+</div>
+<!-- Total & Action Triggers -->
+<div class="pt-space-2xs flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Total Paid</span>
+<p class="font-headline-sm text-headline-sm font-bold text-primary">$16.00</p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-3 py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-1 transition-colors" onclick="toggleReceipt('rec-86102')">
+<span class="material-symbols-outlined text-[16px]">receipt</span>
+<span>View Receipt</span>
+</button>
+<button class="px-space-md py-2 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1" onclick="triggerReorder('MAJU-86102', 2)">
+<span class="material-symbols-outlined text-[16px]">autorenew</span>
+<span>Re-order All Items</span>
+</button>
+</div>
+</div>
+<!-- Collapsible receipt view -->
+<div class="hidden pt-space-xs border-t-0 bg-surface-container-high/60 rounded-xl p-space-sm text-body-sm space-y-1" id="rec-86102">
+<div class="flex justify-between text-on-surface">
+<span>Iced Oat Vanilla Latte</span>
+<span>$6.50</span>
+</div>
+<div class="flex justify-between text-on-surface">
+<span>Avocado Smash Brioche</span>
+<span>$9.50</span>
+</div>
+<div class="flex justify-between text-on-surface-variant text-[11px] pt-1">
+<span>Courier delivery tip</span>
+<span>$0.00 (Promo)</span>
+</div>
+<div class="flex justify-between font-label-sm text-primary pt-1 font-bold">
+<span>Total billed to Apple Pay •••• 4128</span>
+<span>$16.00</span>
+</div>
+</div>
+</article>
+<!-- Card 3: Oct 18, 3:15 PM -->
+<article class="order-card rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_4px_16px_rgba(62,39,35,0.06)] space-y-space-sm" data-category="takeaway">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-xl bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+</div>
+<div>
+<div class="flex items-center gap-1">
+<h2 class="font-title-sm text-title-sm text-primary tracking-tight">Order #MAJU-79340</h2>
+<span class="text-[10px] bg-secondary-fixed text-on-secondary-fixed font-label-sm px-1.5 py-0.2 rounded">Takeaway</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Oct 18 • 3:15 PM</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant px-2.5 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant"></span>
+          Delivered
+        </span>
+</div>
+<!-- Item Detail Box -->
+<div class="bg-surface-container-low rounded-xl p-space-sm space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<img class="w-14 h-14 rounded-lg object-cover shadow-sm shrink-0" data-alt="A vibrant green ceremonial Japanese matcha latte dusted with crushed emerald pistachios in a warm handcrafted ceramic mug, soft cafe lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp3EKoZF0wyKm5cdPT5Hj_63YCB4IiwmRgBQQO-qd8KlumkZr-bBZ9dRcmEK7Ck_QfoczzaatKUBrhNzDaP0qng6LXVTyYaYKTcbxvcLGdGqhr_LfGhhkZ56z321l0yYkD9XRq_2v_4hU7ijW5Fy-ieGkKNBwS7-4wVuuzygQtlT_RfuJrWsGw-a1V04RT9ng5e1hXTbELyERUTbqmDqR9nbBe1CDLcZ_mFyUxM56SCj0snrfBBhwl">
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="font-label-lg text-label-lg text-primary truncate">Matcha Pistachio Latte</p>
+<span class="font-label-md text-label-md text-on-surface font-semibold shrink-0 ml-2">1x</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Hot • Pistachio Cream • Honey</p>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-2xs font-body-sm text-body-sm">
+<span class="flex items-center gap-1 truncate">
+<span class="material-symbols-outlined text-[16px]">cookie</span>
+            Double Espresso Brownie (1)
+          </span>
+<span class="font-label-md text-label-md text-on-surface font-medium shrink-0">Gluten-free</span>
+</div>
+</div>
+<!-- Total & Action Triggers -->
+<div class="pt-space-2xs flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Total Paid</span>
+<p class="font-headline-sm text-headline-sm font-bold text-primary">$11.25</p>
+</div>
+<button class="px-space-md py-2 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1" onclick="triggerReorder('MAJU-79340', 2)">
+<span class="material-symbols-outlined text-[16px]">autorenew</span>
+<span>Re-order All Items</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Re-order Delight Toast Notification (Hidden by default) -->
+<aside class="fixed bottom-20 left-4 right-4 z-40 transform translate-y-32 opacity-0 transition-all duration-300 pointer-events-none" id="reorder-toast">
+<div class="bg-primary text-on-primary p-space-sm rounded-2xl shadow-xl flex items-center justify-between pointer-events-auto">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div>
+<p class="font-label-md text-label-md" id="toast-title">Cart updated!</p>
+<p class="font-body-sm text-body-sm text-surface-container-high" id="toast-subtitle">Items added to your basket</p>
+</div>
+</div>
+<button class="px-3 py-1.5 bg-secondary-container hover:bg-secondary text-on-secondary rounded-full font-label-sm text-label-sm font-semibold">
+        Checkout
+      </button>
+</div>
+</aside>
+<!-- Interactive Rating Modal -->
+<dialog class="backdrop:bg-primary/40 backdrop:backdrop-blur-sm bg-transparent p-0 m-auto max-w-sm w-full outline-none" id="rating-dialog">
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-2xl space-y-space-md mx-4">
+<div class="text-center space-y-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-high mx-auto flex items-center justify-center text-secondary mb-2">
+<span class="material-symbols-outlined text-[26px]">coffee</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">How was your order?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="rating-modal-order-id">Maju Cafe Downtown Roastery</p>
+</div>
+<!-- Star Rating Interaction -->
+<div class="flex justify-center gap-2" id="star-container">
+<button class="star-btn text-outline hover:text-secondary transition-colors" onclick="setStars(1)" type="button"><span class="material-symbols-outlined text-[32px]">star</span></button>
+<button class="star-btn text-outline hover:text-secondary transition-colors" onclick="setStars(2)" type="button"><span class="material-symbols-outlined text-[32px]">star</span></button>
+<button class="star-btn text-outline hover:text-secondary transition-colors" onclick="setStars(3)" type="button"><span class="material-symbols-outlined text-[32px]">star</span></button>
+<button class="star-btn text-outline hover:text-secondary transition-colors" onclick="setStars(4)" type="button"><span class="material-symbols-outlined text-[32px]">star</span></button>
+<button class="star-btn text-outline hover:text-secondary transition-colors" onclick="setStars(5)" type="button"><span class="material-symbols-outlined text-[32px]">star</span></button>
+</div>
+<!-- Thought notes -->
+<div class="bg-surface-container-low rounded-xl p-space-xs">
+<textarea class="w-full bg-transparent border-none outline-none font-body-sm text-body-sm text-primary placeholder:text-outline resize-none" placeholder="Share aroma, temperature, or notes for the barista..." rows="2"></textarea>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="flex-1 py-2 rounded-full bg-surface-container text-primary font-label-md text-label-md" onclick="closeReviewModal()" type="button">Cancel</button>
+<button class="flex-1 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm" onclick="submitReview()" type="button">Submit Review</button>
+</div>
+</div>
+</dialog>
+<!-- Empty state placeholder (hidden initially) -->
+<div class="hidden text-center py-space-2xl space-y-space-sm" id="empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-container-high mx-auto flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[32px]">receipt_long</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">No orders found</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">You don't have any orders matching this category yet.</p>
+</div>
+</div>
+<!-- Warm artisanal footer sign-off -->
+<footer class="pt-space-sm pb-space-xs text-center space-y-1">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Locally Roasted With Care</p>
+<p class="font-body-sm text-body-sm text-outline">Need help with an old order? Visit Maju Help Center in the tab below.</p>
+</footer>
+</div>
+<script>
+  // Tab Filter micro-interaction
+  function filterOrders(category, activeBtn) {
+    const buttons = document.querySelectorAll('.tab-btn');
+    buttons.forEach(btn => {
+      btn.className = 'tab-btn flex-1 py-1.5 px-space-sm rounded-full font-label-md text-label-md text-center transition-all duration-200 text-on-surface-variant hover:text-on-surface';
+    });
+    activeBtn.className = 'tab-btn flex-1 py-1.5 px-space-sm rounded-full font-label-md text-label-md text-center transition-all duration-200 bg-primary text-on-primary shadow-sm';
+
+    const cards = document.querySelectorAll('.order-card');
+    let visibleCount = 0;
+    cards.forEach(card => {
+      const cardCat = card.getAttribute('data-category');
+      if (category === 'all' || cardCat === category) {
+        card.style.display = 'block';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    const emptyState = document.getElementById('empty-state');
+    if (visibleCount === 0) {
+      emptyState.classList.remove('hidden');
+    } else {
+      emptyState.classList.add('hidden');
+    }
+  }
+
+  // Re-order instant feedback toast
+  let toastTimer;
+  function triggerReorder(orderCode, itemCount) {
+    const toast = document.getElementById('reorder-toast');
+    const toastTitle = document.getElementById('toast-title');
+    const toastSubtitle = document.getElementById('toast-subtitle');
+
+    toastTitle.innerText = 'Added ' + itemCount + ' items from #' + orderCode;
+    toastSubtitle.innerText = 'Freshly queued to your active cafe cart';
+
+    toast.classList.remove('translate-y-32', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('translate-y-32', 'opacity-0');
+    }, 3600);
+  }
+
+  // Toggle receipt dropdown
+  function toggleReceipt(id) {
+    const receipt = document.getElementById(id);
+    if (receipt) {
+      receipt.classList.toggle('hidden');
+    }
+  }
+
+  // Review Dialog Interactions
+  const dialog = document.getElementById('rating-dialog');
+  function openReviewModal(orderNum) {
+    document.getElementById('rating-modal-order-id').innerText = 'Order #' + orderNum + ' • Fresh Experience';
+    setStars(5);
+    dialog.showModal();
+  }
+
+  function closeReviewModal() {
+    dialog.close();
+  }
+
+  function setStars(count) {
+    const stars = document.querySelectorAll('#star-container .star-btn span');
+    stars.forEach((star, index) => {
+      if (index < count) {
+        star.parentElement.classList.remove('text-outline');
+        star.parentElement.classList.add('text-secondary');
+        star.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        star.parentElement.classList.remove('text-secondary');
+        star.parentElement.classList.add('text-outline');
+        star.style.fontVariationSettings = "'FILL' 0";
+      }
+    });
+  }
+
+  function submitReview() {
+    closeReviewModal();
+    const toast = document.getElementById('reorder-toast');
+    const toastTitle = document.getElementById('toast-title');
+    const toastSubtitle = document.getElementById('toast-subtitle');
+
+    toastTitle.innerText = 'Thank you for your feedback! ☕';
+    toastSubtitle.innerText = 'Earned +15 bonus Maju Beans';
+
+    toast.classList.remove('translate-y-32', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('translate-y-32', 'opacity-0');
+    }, 3200);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(62,39,35,0.06)]" data-active-classes="text-secondary"><div class="flex items-center justify-around h-16 px-gutter-mobile"><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant transition-colors" data-path="home-menu" href="#"><span class="material-symbols-outlined text-[24px]">local_cafe</span><span class="font-label-sm text-label-sm mt-space-2xs">Menu</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant transition-colors" data-path="orders-tracking" href="#"><span class="material-symbols-outlined text-[24px]">moped</span><span class="font-label-sm text-label-sm mt-space-2xs">Orders</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-12 transition-colors text-secondary" data-path="order-history" href="#"><span class="material-symbols-outlined text-[24px]">receipt_long</span><span class="font-label-sm text-label-sm mt-space-2xs">History</span></a><a class="flex flex-col items-center justify-center w-14 h-12 text-on-surface-variant transition-colors" data-path="help-support" href="#"><span class="material-symbols-outlined text-[24px]">support_agent</span><span class="font-label-sm text-label-sm mt-space-2xs">Help</span></a></div></nav></body></html>

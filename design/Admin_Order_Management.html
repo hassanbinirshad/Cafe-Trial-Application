@@ -1,0 +1,405 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "tertiary-fixed-dim": "#88d982", "on-secondary-fixed-variant": "#802a00", "secondary-fixed-dim": "#ffb59a", "surface-variant": "#ffdbce", "tertiary-container": "#003508", "tertiary-fixed": "#a3f69c", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#005312", "surface-container-high": "#ffe2d9", "on-secondary-container": "#531800", "inverse-on-surface": "#ffede7", "secondary-container": "#fc6018", "on-primary-fixed": "#2b1613", "on-error-container": "#93000a", "on-error": "#ffffff", "on-tertiary-fixed": "#002204", "surface-container-highest": "#ffdbce", "on-primary": "#ffffff", "inverse-primary": "#e3beb8", "on-surface": "#2b160f", "surface-bright": "#fff8f6", "surface-container-low": "#fff1ec", "surface-container": "#ffe9e2", "on-primary-fixed-variant": "#5b403c", "surface-tint": "#745853", "on-secondary-fixed": "#380d00", "secondary-fixed": "#ffdbcf", "surface-container-lowest": "#ffffff", "outline": "#827472", "surface-dim": "#f8d2c4", "primary-container": "#3e2723", "on-primary-container": "#ae8d87", "on-tertiary-container": "#56a554", "primary-fixed": "#ffdad4", "error": "#ba1a1a", "inverse-surface": "#422b22", "on-secondary": "#ffffff", "tertiary": "#001d03", "primary": "#271310", "surface": "#fff8f6", "secondary": "#a83900", "background": "#fff8f6", "outline-variant": "#d3c3c0", "on-background": "#2b160f", "on-surface-variant": "#504442", "primary-fixed-dim": "#e3beb8" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-desktop": "3rem", "space-xl": "2rem", "space-2xl": "3rem", "gutter-desktop": "1.5rem", "space-lg": "1.5rem", "space-xs": "0.5rem", "space-3xl": "4rem", "container-max": "75rem", "space-sm": "0.75rem", "gutter-mobile": "1rem", "space-md": "1rem", "margin-mobile": "1rem", "margin-tablet": "2rem", "space-2xs": "0.25rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-sm": ["Inter"], "title-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "display-lg-mobile": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}], "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}], "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}], "title-sm": ["16px", {"lineHeight": "22px", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "700"}], "headline-lg-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700"}], "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}], "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(62,39,35,0.04)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 -ml-1 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Maju Cafe Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf5oPzuLdVbXf2W5Il2jwmHi9JUtE_mztwc0vdq0DzFWFc-rmgrkMmo-wzQNwvcw0B96t1RR0Q89PsrWye4QnSlq61ttp3YZ60fxh0OGNEAIKUlachjrjjr8DEofSCxdN0oS9F4d9pY81UeltGfzQE2eJOYfjt0qvFa1_g3raaqP-KSXwja3vewQyL5mAWZuCxFlG3FjSAgRQP5h6Lc56vQQ5zmDmAQJgPYhROcZvBTsmQKTAeIJgk"><h1 class="font-title-md text-title-md text-primary tracking-tight truncate max-w-[150px] sm:max-w-none">Order Management</h1></div><div class="flex items-center gap-space-2xs"><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(62,39,35,0.08)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6kMr2kENyWZiFDaZZfEQn9ezSPnwWOSpfUZNM2t5lWXpk850ZXay3ETpXef5Ojx18uSRfXcG9ju471tLFV23CrIdPx4S7JF9l9DqVodngSAf_IiK6FBhIotiCt5OGUbrJOKPrxEeDHffeT4gxqoh5hQdnhAees6Q-rfTUhJNSsjwb9z0UigtqkAcocCKSZ5eTO6HTp4YCHLV8rlax2IQsO2FnbH6vkmN4z-WqP9ivZA7YFtmACA3R"></div></div></div></header><main class="flex-1 flex flex-col relative w-full bg-surface pt-16 pb-safe"><div class="flex flex-col w-full pb-10">
+<!-- Top Summary & Control Deck -->
+<div class="px-gutter-mobile pt-space-md pb-space-sm flex flex-col gap-space-sm">
+<!-- Header Line & Live Pulse Badge -->
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Kitchen &amp; Floor Ops</p>
+<h2 class="font-headline-sm text-headline-sm text-primary">Live Orders</h2>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1.5 rounded-full shadow-sm">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="font-label-md text-label-md text-secondary font-bold" id="live-counter">18 Active Orders</span>
+</div>
+</div>
+<!-- Live Performance Metric Cards -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-2xs">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Avg Prep</span>
+<span class="font-title-sm text-title-sm text-primary mt-0.5">8.4 <span class="font-body-sm text-body-sm text-on-surface-variant">min</span></span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Courier ETA</span>
+<span class="font-title-sm text-title-sm text-secondary mt-0.5">14 <span class="font-body-sm text-body-sm text-on-surface-variant">min</span></span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Rush Level</span>
+<span class="font-title-sm text-title-sm text-on-secondary-container mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_fire_department</span> High
+        </span>
+</div>
+</div>
+<!-- Search Input -->
+<div class="relative w-full mt-space-2xs">
+<div class="absolute inset-y-0 left-0 pl-space-sm flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full bg-surface-container-low pl-10 pr-space-md py-2.5 rounded-full font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:bg-surface-container-lowest shadow-sm transition-all" id="order-search" oninput="filterCards()" placeholder="Search Order # or Customer..." type="text">
+<button class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-on-surface-variant hover:text-primary" id="clear-btn" onclick="clearSearch()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Category Pill Horizontal Scroller -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-1 mt-1 -mx-gutter-mobile px-gutter-mobile">
+<button class="tab-btn active shrink-0 px-space-sm py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all" onclick="filterTab('all', this)">
+        All (38)
+      </button>
+<button class="tab-btn shrink-0 px-space-sm py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" onclick="filterTab('incoming', this)">
+        Incoming (4)
+      </button>
+<button class="tab-btn shrink-0 px-space-sm py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" onclick="filterTab('prep', this)">
+        Preparing (6)
+      </button>
+<button class="tab-btn shrink-0 px-space-sm py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" onclick="filterTab('delivery', this)">
+        Out for Delivery (8)
+      </button>
+<button class="tab-btn shrink-0 px-space-sm py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all" onclick="filterTab('completed', this)">
+        Completed (142)
+      </button>
+</div>
+</div>
+<!-- Queue Card Stream -->
+<div class="px-gutter-mobile flex flex-col gap-space-md mt-space-2xs" id="orders-stream">
+<!-- Card 1: Incoming -->
+<div class="order-card bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(62,39,35,0.06)] flex flex-col gap-space-sm transition-all" data-name="Liam Vance" data-order-id="#MAJU-89429" data-status="incoming">
+<!-- Card Header -->
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-primary tracking-tight">#MAJU-89429</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">• 2 mins ago</span>
+</div>
+<span class="font-body-md text-body-md text-primary font-semibold mt-0.5">Liam Vance</span>
+</div>
+<!-- Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm">
+<span class="h-1.5 w-1.5 rounded-full bg-secondary animate-pulse"></span>
+          Incoming
+        </span>
+</div>
+<!-- Order Details & Meta -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 items • Delivery</span>
+<span class="font-title-sm text-title-sm text-primary font-bold">$14.50</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">distance</span>
+<span class="truncate">Deliver to 88 Clinton St</span>
+</div>
+<div class="pt-1 mt-1 flex flex-col gap-1">
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+              1x Artisanal Cold Brew
+            </span>
+<span class="text-on-surface-variant">Oat Milk, +1 Shot</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+              1x Butter Croissant
+            </span>
+<span class="text-on-surface-variant">Warmed</span>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 py-2.5 px-space-sm bg-primary hover:bg-primary-container text-on-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm transition-all" onclick="updateOrderStatus(this, 'Preparing', 'prep')">
+<span class="material-symbols-outlined text-[18px]">skillet</span>
+          Accept &amp; Start Prep
+        </button>
+<button class="px-3.5 py-2.5 bg-surface-container hover:bg-error-container text-on-surface-variant hover:text-error rounded-full font-label-md text-label-md flex items-center justify-center transition-all" onclick="cancelOrder(this)" title="Reject or Cancel Order">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Out for Delivery -->
+<div class="order-card bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(62,39,35,0.06)] flex flex-col gap-space-sm transition-all" data-name="Sarah Jenkins" data-order-id="#MAJU-89421" data-status="delivery">
+<!-- Card Header -->
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-primary tracking-tight">#MAJU-89421</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">• 14 mins ago</span>
+</div>
+<span class="font-body-md text-body-md text-primary font-semibold mt-0.5">Sarah Jenkins</span>
+</div>
+<!-- Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-tertiary-container font-label-sm text-label-sm font-bold">
+<span class="h-1.5 w-1.5 rounded-full bg-on-tertiary-container"></span>
+          Out for Delivery
+        </span>
+</div>
+<!-- Order Details & Meta -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 items • Priority Delivery</span>
+<span class="font-title-sm text-title-sm text-primary font-bold">$24.57</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">pin_drop</span>
+<span class="truncate">Deliver to 14 Maple St (Apt 4B)</span>
+</div>
+<!-- Assigned Courier Info Strip -->
+<div class="bg-surface-container-lowest p-2 rounded-lg flex items-center justify-between mt-1 shadow-sm">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">moped</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Alex Miller</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Scooter • 4 min away</span>
+</div>
+</div>
+<a class="p-1.5 bg-surface-container-low hover:bg-surface-container rounded-full text-secondary transition-colors" href="tel:5550192" title="Contact courier">
+<span class="material-symbols-outlined text-[16px]">call</span>
+</a>
+</div>
+<!-- Items Collapsible List -->
+<div class="pt-1 mt-1 flex flex-col gap-1">
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+              1x Velvet Caramel Macchiato
+            </span>
+<span class="text-on-surface-variant">Whole Milk</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+              1x Truffle Toast
+            </span>
+<span class="text-on-surface-variant">Extra Aioli</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+              2x Pecan Swirl
+            </span>
+<span class="text-on-surface-variant">Packaged box</span>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 py-2.5 px-space-sm bg-surface-container hover:bg-surface-container-high text-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 transition-all" onclick="toggleMapPreview(this)">
+<span class="material-symbols-outlined text-[18px] text-secondary">map</span>
+          Live Map
+        </button>
+<button class="flex-1 py-2.5 px-space-sm bg-primary hover:bg-primary-container text-on-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm transition-all" onclick="markOrderDelivered(this)">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+          Mark Delivered
+        </button>
+</div>
+<!-- Embedded Interactive Map View (Collapsible) -->
+<div class="map-view hidden flex-col gap-2 pt-2 transition-all">
+<div class="w-full h-36 rounded-xl bg-surface-container overflow-hidden shadow-inner relative flex items-center justify-center text-on-surface-variant" data-location="14 Maple Street, Brooklyn, NY">
+<div class="absolute inset-0 bg-surface-container-high/40 flex items-center justify-center">
+<div class="bg-surface-container-lowest px-3 py-1.5 rounded-full shadow-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">navigation</span>
+<span class="font-label-sm text-label-sm text-primary">Alex: 0.6 miles to 14 Maple St</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Ready for Pickup -->
+<div class="order-card bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_2px_12px_rgba(62,39,35,0.06)] flex flex-col gap-space-sm transition-all" data-name="Maya Lin" data-order-id="#MAJU-89418" data-status="prep">
+<!-- Card Header -->
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-primary tracking-tight">#MAJU-89418</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">• 22 mins ago</span>
+</div>
+<span class="font-body-md text-body-md text-primary font-semibold mt-0.5">Maya Lin</span>
+</div>
+<!-- Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">storefront</span>
+          Ready for Pickup
+        </span>
+</div>
+<!-- Order Details & Meta -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 item • Takeaway Stand</span>
+<span class="font-title-sm text-title-sm text-primary font-bold">$6.50</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">shopping_bag</span>
+<span class="truncate">Pickup Shelf #3 (Pre-paid)</span>
+</div>
+<div class="pt-1 mt-1 flex flex-col gap-1">
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+              1x Matcha Pistachio Latte
+            </span>
+<span class="text-on-surface-variant">Hot • Oat Milk</span>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center gap-space-xs pt-1">
+<button class="w-full py-2.5 px-space-sm bg-secondary hover:bg-secondary-container text-on-secondary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm transition-all" onclick="handOverOrder(this)">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+          Hand Over to Customer
+        </button>
+</div>
+</div>
+<!-- Empty State Container (Default Hidden) -->
+<div class="hidden flex-col items-center justify-center py-space-3xl px-space-lg text-center bg-surface-container-lowest rounded-2xl shadow-sm" id="empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant mb-space-sm">
+<span class="material-symbols-outlined text-[32px] text-secondary">coffee_maker</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-primary font-bold">No orders found</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 max-w-xs">
+        There are no live tickets matching your current filter. Incoming tickets will appear automatically.
+      </p>
+</div>
+</div>
+<!-- Micro-Notification Toast Container -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none transition-all duration-300 opacity-0 transform translate-y-4" id="toast">
+<div class="bg-primary-container text-on-primary px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed" id="toast-icon">check_circle</span>
+<span id="toast-msg">Order updated</span>
+</div>
+</div>
+</div>
+<script>
+  let currentActiveTab = 'all';
+
+  function showToast(message, icon = 'check_circle') {
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toast-msg');
+    const toastIcon = document.getElementById('toast-icon');
+    if (!toast || !toastMsg) return;
+    toastMsg.textContent = message;
+    toastIcon.textContent = icon;
+    toast.classList.remove('opacity-0', 'translate-y-4');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', 'translate-y-4');
+    }, 2400);
+  }
+
+  function filterTab(category, btnElement) {
+    currentActiveTab = category;
+    
+    // Update active styling
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.classList.remove('bg-primary', 'text-on-primary');
+      btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+    btnElement.classList.remove('bg-surface-container', 'text-on-surface-variant');
+    btnElement.classList.add('bg-primary', 'text-on-primary');
+
+    filterCards();
+  }
+
+  function filterCards() {
+    const query = document.getElementById('order-search').value.toLowerCase().trim();
+    const clearBtn = document.getElementById('clear-btn');
+    const cards = document.querySelectorAll('.order-card');
+    const emptyState = document.getElementById('empty-state');
+    let visibleCount = 0;
+
+    if (query.length > 0) {
+      clearBtn.classList.remove('hidden');
+    } else {
+      clearBtn.classList.add('hidden');
+    }
+
+    cards.forEach(card => {
+      const status = card.getAttribute('data-status');
+      const orderId = card.getAttribute('data-order-id').toLowerCase();
+      const customer = card.getAttribute('data-name').toLowerCase();
+
+      const matchesTab = (currentActiveTab === 'all') || (status === currentActiveTab);
+      const matchesSearch = !query || orderId.includes(query) || customer.includes(query);
+
+      if (matchesTab && matchesSearch) {
+        card.classList.remove('hidden');
+        visibleCount++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+
+    if (visibleCount === 0) {
+      emptyState.classList.remove('hidden');
+      emptyState.classList.add('flex');
+    } else {
+      emptyState.classList.add('hidden');
+      emptyState.classList.remove('flex');
+    }
+  }
+
+  function clearSearch() {
+    const input = document.getElementById('order-search');
+    input.value = '';
+    filterCards();
+    input.focus();
+  }
+
+  function toggleMapPreview(btn) {
+    const card = btn.closest('.order-card');
+    const mapView = card.querySelector('.map-view');
+    if (mapView) {
+      mapView.classList.toggle('hidden');
+      mapView.classList.toggle('flex');
+    }
+  }
+
+  function updateOrderStatus(btn, statusLabel, newCategory) {
+    const card = btn.closest('.order-card');
+    card.setAttribute('data-status', newCategory);
+    btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">check</span> In Kitchen`;
+    btn.classList.remove('bg-primary');
+    btn.classList.add('bg-surface-container', 'text-primary');
+    showToast(`Order marked as ${statusLabel}!`);
+  }
+
+  function markOrderDelivered(btn) {
+    const card = btn.closest('.order-card');
+    card.style.opacity = '0.5';
+    card.style.transform = 'scale(0.98)';
+    setTimeout(() => {
+      card.setAttribute('data-status', 'completed');
+      showToast('Order #MAJU-89421 completed!');
+      filterCards();
+    }, 400);
+  }
+
+  function handOverOrder(btn) {
+    const card = btn.closest('.order-card');
+    card.style.opacity = '0.5';
+    setTimeout(() => {
+      card.setAttribute('data-status', 'completed');
+      showToast('Takeaway handed over cleanly!', 'verified');
+      filterCards();
+    }, 400);
+  }
+
+  function cancelOrder(btn) {
+    if (confirm('Are you sure you want to cancel/reject this incoming order?')) {
+      const card = btn.closest('.order-card');
+      card.remove();
+      showToast('Order was cancelled', 'cancel');
+      filterCards();
+    }
+  }
+</script></main></body></html>
